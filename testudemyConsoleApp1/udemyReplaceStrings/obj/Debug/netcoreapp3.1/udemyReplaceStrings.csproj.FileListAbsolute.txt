@@ -1,0 +1,13 @@
+D:\udemyrepos\testudemyConsoleApp1\udemyReplaceStrings\obj\Debug\netcoreapp3.1\udemyReplaceStrings.GeneratedMSBuildEditorConfig.editorconfig
+D:\udemyrepos\testudemyConsoleApp1\udemyReplaceStrings\obj\Debug\netcoreapp3.1\udemyReplaceStrings.AssemblyInfoInputs.cache
+D:\udemyrepos\testudemyConsoleApp1\udemyReplaceStrings\obj\Debug\netcoreapp3.1\udemyReplaceStrings.AssemblyInfo.cs
+D:\udemyrepos\testudemyConsoleApp1\udemyReplaceStrings\obj\Debug\netcoreapp3.1\udemyReplaceStrings.csproj.CoreCompileInputs.cache
+D:\udemyrepos\testudemyConsoleApp1\udemyReplaceStrings\bin\Debug\netcoreapp3.1\udemyReplaceStrings.exe
+D:\udemyrepos\testudemyConsoleApp1\udemyReplaceStrings\bin\Debug\netcoreapp3.1\udemyReplaceStrings.deps.json
+D:\udemyrepos\testudemyConsoleApp1\udemyReplaceStrings\bin\Debug\netcoreapp3.1\udemyReplaceStrings.runtimeconfig.json
+D:\udemyrepos\testudemyConsoleApp1\udemyReplaceStrings\bin\Debug\netcoreapp3.1\udemyReplaceStrings.runtimeconfig.dev.json
+D:\udemyrepos\testudemyConsoleApp1\udemyReplaceStrings\bin\Debug\netcoreapp3.1\udemyReplaceStrings.dll
+D:\udemyrepos\testudemyConsoleApp1\udemyReplaceStrings\bin\Debug\netcoreapp3.1\udemyReplaceStrings.pdb
+D:\udemyrepos\testudemyConsoleApp1\udemyReplaceStrings\obj\Debug\netcoreapp3.1\udemyReplaceStrings.dll
+D:\udemyrepos\testudemyConsoleApp1\udemyReplaceStrings\obj\Debug\netcoreapp3.1\udemyReplaceStrings.pdb
+D:\udemyrepos\testudemyConsoleApp1\udemyReplaceStrings\obj\Debug\netcoreapp3.1\udemyReplaceStrings.genruntimeconfig.cache

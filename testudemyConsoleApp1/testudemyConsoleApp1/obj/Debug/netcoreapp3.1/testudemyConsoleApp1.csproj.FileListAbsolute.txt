@@ -1,0 +1,14 @@
+D:\udemyrepos\testudemyConsoleApp1\testudemyConsoleApp1\bin\Debug\netcoreapp3.1\testudemyConsoleApp1.exe
+D:\udemyrepos\testudemyConsoleApp1\testudemyConsoleApp1\bin\Debug\netcoreapp3.1\testudemyConsoleApp1.deps.json
+D:\udemyrepos\testudemyConsoleApp1\testudemyConsoleApp1\bin\Debug\netcoreapp3.1\testudemyConsoleApp1.runtimeconfig.json
+D:\udemyrepos\testudemyConsoleApp1\testudemyConsoleApp1\bin\Debug\netcoreapp3.1\testudemyConsoleApp1.runtimeconfig.dev.json
+D:\udemyrepos\testudemyConsoleApp1\testudemyConsoleApp1\bin\Debug\netcoreapp3.1\testudemyConsoleApp1.dll
+D:\udemyrepos\testudemyConsoleApp1\testudemyConsoleApp1\bin\Debug\netcoreapp3.1\testudemyConsoleApp1.pdb
+D:\udemyrepos\testudemyConsoleApp1\testudemyConsoleApp1\obj\Debug\netcoreapp3.1\testudemyConsoleApp1.csproj.AssemblyReference.cache
+D:\udemyrepos\testudemyConsoleApp1\testudemyConsoleApp1\obj\Debug\netcoreapp3.1\testudemyConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+D:\udemyrepos\testudemyConsoleApp1\testudemyConsoleApp1\obj\Debug\netcoreapp3.1\testudemyConsoleApp1.AssemblyInfoInputs.cache
+D:\udemyrepos\testudemyConsoleApp1\testudemyConsoleApp1\obj\Debug\netcoreapp3.1\testudemyConsoleApp1.AssemblyInfo.cs
+D:\udemyrepos\testudemyConsoleApp1\testudemyConsoleApp1\obj\Debug\netcoreapp3.1\testudemyConsoleApp1.csproj.CoreCompileInputs.cache
+D:\udemyrepos\testudemyConsoleApp1\testudemyConsoleApp1\obj\Debug\netcoreapp3.1\testudemyConsoleApp1.dll
+D:\udemyrepos\testudemyConsoleApp1\testudemyConsoleApp1\obj\Debug\netcoreapp3.1\testudemyConsoleApp1.pdb
+D:\udemyrepos\testudemyConsoleApp1\testudemyConsoleApp1\obj\Debug\netcoreapp3.1\testudemyConsoleApp1.genruntimeconfig.cache

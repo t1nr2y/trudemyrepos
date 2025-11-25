@@ -1,0 +1,16 @@
+D:\udemyrepos\testudemyConsoleApp1\timezonetests\bin\Debug\net5.0\timezonetests.exe
+D:\udemyrepos\testudemyConsoleApp1\timezonetests\bin\Debug\net5.0\timezonetests.deps.json
+D:\udemyrepos\testudemyConsoleApp1\timezonetests\bin\Debug\net5.0\timezonetests.runtimeconfig.json
+D:\udemyrepos\testudemyConsoleApp1\timezonetests\bin\Debug\net5.0\timezonetests.runtimeconfig.dev.json
+D:\udemyrepos\testudemyConsoleApp1\timezonetests\bin\Debug\net5.0\timezonetests.dll
+D:\udemyrepos\testudemyConsoleApp1\timezonetests\bin\Debug\net5.0\ref\timezonetests.dll
+D:\udemyrepos\testudemyConsoleApp1\timezonetests\bin\Debug\net5.0\timezonetests.pdb
+D:\udemyrepos\testudemyConsoleApp1\timezonetests\obj\Debug\net5.0\timezonetests.csproj.AssemblyReference.cache
+D:\udemyrepos\testudemyConsoleApp1\timezonetests\obj\Debug\net5.0\timezonetests.GeneratedMSBuildEditorConfig.editorconfig
+D:\udemyrepos\testudemyConsoleApp1\timezonetests\obj\Debug\net5.0\timezonetests.AssemblyInfoInputs.cache
+D:\udemyrepos\testudemyConsoleApp1\timezonetests\obj\Debug\net5.0\timezonetests.AssemblyInfo.cs
+D:\udemyrepos\testudemyConsoleApp1\timezonetests\obj\Debug\net5.0\timezonetests.csproj.CoreCompileInputs.cache
+D:\udemyrepos\testudemyConsoleApp1\timezonetests\obj\Debug\net5.0\timezonetests.dll
+D:\udemyrepos\testudemyConsoleApp1\timezonetests\obj\Debug\net5.0\ref\timezonetests.dll
+D:\udemyrepos\testudemyConsoleApp1\timezonetests\obj\Debug\net5.0\timezonetests.pdb
+D:\udemyrepos\testudemyConsoleApp1\timezonetests\obj\Debug\net5.0\timezonetests.genruntimeconfig.cache
